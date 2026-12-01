@@ -37,7 +37,7 @@ trait ExceptionTrait
     public static function validateOrThrow(
         base\Model $model,
         ?array $attributeNames = null,
-        bool $cleanErrors = true
+        bool $cleanErrors = true,
     ): base\Model {
         if (!$model->validate($attributeNames, $cleanErrors)) {
             throw new static($model);
@@ -51,12 +51,12 @@ trait ExceptionTrait
      */
     public static function saveOrThrow(
         db\ActiveRecordInterface $record,
-        ?array $attributeNames = null
+        ?array $attributeNames = null,
     ): db\ActiveRecordInterface {
         if (!$record->save(true, $attributeNames)) {
             if (!$record instanceof base\Model) {
                 throw new \InvalidArgumentException(
-                    "Unable to throw validation failure for " . get_class($record)
+                    "Unable to throw validation failure for " . get_class($record),
                 );
             }
 

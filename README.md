@@ -1,6 +1,9 @@
 # Yii2 Validation Exception
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-validation-exception/version)](https://packagist.org/packages/horat1us/yii2-validation-exception)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-validation-exception/downloads)](https://packagist.org/packages/horat1us/yii2-validation-exception)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-validation-exception/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-validation-exception/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-validation-exception/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-validation-exception)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-validation-exception/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-validation-exception)
+[![License](https://poser.pugx.org/horat1us/yii2-validation-exception/license)](https://packagist.org/packages/horat1us/yii2-validation-exception)
 
 This package add additional methods and exception for model validation.  
 Main purpose is to prevent mistakes while models validations (forgot to check validation result for failse etc).  

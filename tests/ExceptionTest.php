@@ -18,7 +18,7 @@ class ExceptionTest extends TestCase
 {
     public function testConstruct(): void
     {
-        $model = new base\Model;
+        $model = new base\Model();
         $exception = new Validation\Exception($model);
 
         $this->assertEquals("yii\base\Model validation errors", $exception->getMessage());
@@ -122,7 +122,7 @@ class ExceptionTest extends TestCase
         /** @noinspection PhpUnhandledExceptionInspection */
         $this->assertEquals(
             $record,
-            Validation\Exception::saveOrThrow($record)
+            Validation\Exception::saveOrThrow($record),
         );
     }
 }
