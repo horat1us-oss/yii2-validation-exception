@@ -1,5 +1,5 @@
 # Yii2 Validation Exception
-[![Test & Lint](https://github.com/Horat1us/yii2-validation-exception/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/Horat1us/yii2-validation-exception/actions/workflows/php.yml)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-validation-exception/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-validation-exception/actions/workflows/php.yml)
 [![codecov](https://codecov.io/gh/Horat1us/yii2-validation-exception/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-validation-exception)
 
 This package add additional methods and exception for model validation.  
