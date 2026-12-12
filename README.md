@@ -8,7 +8,7 @@
 This package add additional methods and exception for model validation.  
 Main purpose is to prevent mistakes while models validations (forgot to check validation result for failse etc).  
 
-Previous implementation was available in [horat1us/yii2-base](https://github.com/Horat1us/yii2-base) package
+Previous implementation was available in [horat1us/yii2-base](https://github.com/horat1us-oss/yii2-base) package
 as ModelExceptionInterface and ModelException. 
 
 Compatibility: tested on PHP 8.4, PHP 8.5
